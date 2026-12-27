@@ -22,7 +22,7 @@ More project work (booking systems, e-commerce and automation builds) is shown o
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/zain-ali-zafar-29006436b/) · [Portfolio](https://zainalizafar.github.io/) · [Fiverr](https://www.fiverr.com/creativehubzain) · [Upwork](https://www.upwork.com/freelancers/~01c0c42f9eca788bc8)
+[LinkedIn](https://www.linkedin.com/in/zainalizafar/) · [Portfolio](https://zainalizafar.github.io/) · [Fiverr](https://www.fiverr.com/creativehubzain) · [Upwork](https://www.upwork.com/freelancers/~01c0c42f9eca788bc8)
 
 ## Contact
 
