@@ -1,41 +1,29 @@
 # Hi, I'm Zain Ali Zafar
 
-**Computer Science Graduate | WordPress & MERN Developer | AI Automation Specialist**
+BCS '25 | WordPress & MERN developer building websites, booking systems and AI automations for small businesses | Open to remote work
 
-## About Me
+## About
 
-I'm a Computer Science graduate (BCS 2025) from The Islamia University of Bahawalpur and a freelance developer since 2024. Based in Bahawalnagar, Punjab, Pakistan, I build practical digital solutions — responsive websites, full-stack applications, and AI-powered automations — for clients, and I'm open to remote opportunities.
+I'm a Computer Science graduate (BCS 2025) from The Islamia University of Bahawalpur and a freelance developer since 2023. Based in Bahawalnagar, Punjab, Pakistan, I build responsive websites, full-stack applications and AI-powered automations for small businesses, and I'm open to remote work.
 
-## Skills
+## Core skills
 
-### Web Development
-WordPress · Elementor · HTML · CSS · JavaScript · React.js · Node.js · Express.js · MongoDB · Django · Java · Python
+WordPress / Elementor · React · Node.js · MongoDB · AI automation with OpenAI · Make.com · Zapier
 
-### AI & Automation
-ChatGPT · OpenAI API · Prompt Engineering · Make.com · Zapier · API Integration
+Also: lead generation, SEO and social media monetization.
 
-### Digital
-Lead Generation · Web Research · SEO · Content Creation · Social Media Monetization
+## Featured projects
 
-### Tools
-Git · Canva · Microsoft Office · Google Workspace
+- **Inspectra — AI Website Audit Tool** — enter a website URL to get speed, mobile, SEO and design scores with prioritised fixes. [Live](https://inspectra-398k.onrender.com) · [Code](https://github.com/zainalizafar/inspectra)
+- **Al-Mashriq Beverages** — bottled drinking water business website for a client in Chishtian, with products, prices and ordering information. [Live](https://zainalizafar.github.io/al-mashriq-beverages/) · [Code](https://github.com/zainalizafar/al-mashriq-beverages)
+- **Personal Portfolio** — my portfolio website with projects, skills and experience. [Live](https://zainalizafar.github.io/) · [Code](https://github.com/zainalizafar/zainalizafar.github.io)
 
-## Featured Projects
+More project work (booking systems, e-commerce and automation builds) is shown on my [portfolio](https://zainalizafar.github.io/).
 
-- **Event Management System** — dashboard for events, users, and bookings with secure login and real-time updates (React.js, Node.js, Express.js, MongoDB)
-- **Car Wash Booking System** — booking flow with payments, real-time appointment tracking, and order management
-- **Food Website** — food delivery platform with authentication, cart, invoices, admin dashboard, and APIs (MERN Stack)
-- **Online Doctor Appointment** — patient booking system with JWT authentication and a responsive interface (MERN Stack)
-- **AI Chatbot Development** — chatbot that answers customer queries and automates routine support conversations (ChatGPT API)
-- **Business Workflow Automation** — automates data entry, reporting, notifications, and everyday business tasks (Make.com, Zapier)
-- **WordPress + AI Integration** — AI content, SEO, and automation added to WordPress websites (WordPress, Elementor, OpenAI API)
+## Connect
 
-
-## Portfolio
-
-🌐 [zainalizafar.github.io](https://zainalizafar.github.io/)
+[LinkedIn](https://www.linkedin.com/in/zain-ali-zafar-29006436b/) · [Portfolio](https://zainalizafar.github.io/) · [Fiverr](https://www.fiverr.com/creativehubzain) · [Upwork](https://www.upwork.com/freelancers/~01c0c42f9eca788bc8)
 
 ## Contact
 
-📧 [azain5883@gmail.com](mailto:azain5883@gmail.com)
- **Inspectra - AI Website Audit Tool** - live: https://inspectra-398k.onrender.com
+📧 azain5883@gmail.com
