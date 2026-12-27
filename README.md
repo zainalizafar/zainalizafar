@@ -30,6 +30,7 @@ Git · Canva · Microsoft Office · Google Workspace
 - **Business Workflow Automation** — automates data entry, reporting, notifications, and everyday business tasks (Make.com, Zapier)
 - **WordPress + AI Integration** — AI content, SEO, and automation added to WordPress websites (WordPress, Elementor, OpenAI API)
 
+
 ## Portfolio
 
 🌐 [zainalizafar.github.io](https://zainalizafar.github.io/)
@@ -37,3 +38,4 @@ Git · Canva · Microsoft Office · Google Workspace
 ## Contact
 
 📧 [azain5883@gmail.com](mailto:azain5883@gmail.com)
+ **Inspectra - AI Website Audit Tool** - live: https://inspectra-398k.onrender.com
